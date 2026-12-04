@@ -1,5 +1,8 @@
 # Ex03 Time Table
 ## Date:29/11/2026
+## Name:JOSHIKA S
+## Ref.no:26006014
+
 
 ## AIM
 To write a html webpage page to display your slot timetable.
